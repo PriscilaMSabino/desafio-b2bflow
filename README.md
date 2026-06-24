@@ -1,3 +1,4 @@
+
 # Desafio b2bflow - Integração Python + Supabase + Z-API
 
 Projeto desenvolvido como desafio técnico para estágio em Desenvolvimento Python.
@@ -31,24 +32,46 @@ Exemplo de mensagem enviada:
 Clone o repositório:
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/PriscilaMSabino/desafio-b2bflow.git
+```
 
+Entre na pasta do projeto:
 
-
+```bash
 cd desafio-b2bflow
+```
 
+Crie e ative o ambiente virtual:
+
+Linux:
+
+```bash
 python -m venv venv
 source venv/bin/activate
+```
 
+Instale as dependências:
+
+```bash
 pip install -r requirements.txt
+```
 
+## Configuração das variáveis de ambiente
+
+Crie um arquivo `.env` na raiz do projeto:
+
+```env
 SUPABASE_URL=sua_url_supabase
 SUPABASE_KEY=sua_chave_supabase
 
 ZAPI_INSTANCE_ID=sua_instance_id
 ZAPI_TOKEN=seu_token
 ZAPI_CLIENT_TOKEN=seu_client_token
+```
 
+## Estrutura do projeto
+
+```text
 desafio-b2bflow/
 │
 ├── main.py
@@ -56,7 +79,25 @@ desafio-b2bflow/
 ├── README.md
 ├── .gitignore
 └── venv/
+```
 
+## Executando o projeto
+
+Com o ambiente virtual ativado:
+
+```bash
 python main.py
+```
 
+A aplicação irá:
 
+- conectar ao Supabase;
+- buscar contatos cadastrados;
+- criar mensagens personalizadas;
+- enviar mensagens via WhatsApp utilizando a API da Z-API.
+
+## Observações
+
+As credenciais da aplicação são armazenadas através de variáveis de ambiente e protegidas pelo arquivo `.gitignore`.
+
+O envio foi realizado com os contatos cadastrados na tabela `contacts` para validação da integração.
